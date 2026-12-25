@@ -38,3 +38,7 @@ You need a rooted phone with Android 8.0 or newer.
 - Some apps may ask you to sign in again after switching.
 - After a restart, your apps go back to **Main**.
 - **Don't uninstall HollowSpace** while you have extra accounts, and back up anything important.
+
+## 📄 License
+
+HollowSpace is licensed under the [GNU General Public License v3.0](LICENSE).
