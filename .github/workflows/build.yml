@@ -47,7 +47,7 @@ jobs:
       STORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
       KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
       KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
-      EXPECTED_SHA256: "A1:58:7E:89:F3:B7:CD:33:12:09:DC:C8:79:23:50:EA:66:DC:B2:7B:F2:EC:B9:92:15:BB:D7:82:3D:E6:76:6E"
+      EXPECTED_SHA256: "44:91:B9:98:25:E7:2F:44:60:E6:25:36:90:C9:F6:CD:FC:B0:42:B5:05:9E:78:84:88:29:FA:BD:8D:5F:6B:3F"
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-java@v5
